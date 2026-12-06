@@ -1,40 +1,39 @@
+<div align="center">
+
+  <!-- Header & Intro -->
+  <img width="56" height="42" alt="Polar Bear" src="./polar-bear.png" />
+  <p>
+    <b>Cyber Security B.Sc. Student in Germany</b> (1st Semester)<br />
+    <sub>Exploring low-level programming, networks & system security</sub>
+  </p>
+
+  <!-- Contact -->
+  <p>
+    <a href="https://discord.com/users/724633488124411954">
+      <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Discord/discord1.svg" alt="Discord" height="15"/>
+    </a>
+  </p>
+
+  <br />
+
+  <!-- Tech Stack -->
+  <h3>Languages</h3>
+  <p>
+    <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Rust/rust1.svg" alt="Rust" />
+    <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Lua/lua2.svg" alt="Lua" />
+    <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Python/python2.svg" alt="Python" />
+    <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Java/java2.svg" alt="Java" />
+    <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/TypeScript/typescript1.svg" alt="TypeScript" />
+  </p>
+
+  <br />
+
+  <!-- GitHub Stats -->
+  <h3>GitHub Stats</h3>
+  <p align="center">
+    <img height="180" src="https://github-stats-extended.vercel.app/api?username=Vinc0739&rank_icon=github&custom_title=Statistics&show_icons=true&include_all_commits=true&theme=ayu-mirage" alt="GitHub Stats" />
+    <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs?username=Vinc0739&langs_count=3&theme=ayu-mirage" alt="Most Used Languages" />
+  </p>
 
 
-<!-----------------------------Badges----------------------------->
-<div align=center>
-  <!-- Discord -->
-  <p><b>Contact</b></p>
-  <a href="https://discord.com/users/724633488124411954">
-    <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Discord/discord1.svg">
-  </a>
-
-  <!-- Systems -->
-  <p>«————»  <b>Systems</b> «————»</p>
-  <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Ubuntu/ubuntu2.svg">
-  <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Windows11/windows112.svg">
-
-  <!-- Languages -->
-  <p>«————————————»  <b>Languages</b> «————————————»</p>
-  <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Javascript/javascript2.svg">
-  <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Rust/rust1.svg">
-  <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Lua/lua2.svg">
-  <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Python/python2.svg">
-  <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Java/java1.svg">
-
-  <!-- Tools -->
-  <p>«————————————————————»  <b>Tools</b> «————————————————————»</p>
-  <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/VisualStudioCode/visualstudiocode1.svg">
-  <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Github/github1.svg">
-  <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/VisualStudio/visualstudio2.svg">
-  <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/PostgreSQL/postgresql3.svg">
-  <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Docker/docker3.svg">
 </div>
-
----
-
-<p align="center">
-  <a href="https://github.com/Vinc0739">
-    <img src="https://streak-stats.demolab.com?user=Vinc0739&theme=transparent&hide_border=true" alt="GitHub Streak"/>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vinc0739" alt="GitHub Languages"/>
-  </a>
-</p>
